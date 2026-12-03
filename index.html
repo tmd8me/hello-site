@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello Site — a small static page</title>
+  <meta name="description" content="A small, clean static site with no build step, served straight from GitHub Pages." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">hello<span class="dot">.</span>site</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="https://github.com/tmd8me/hello-site">Source</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Served from GitHub Pages</p>
+      <h1>Hello, world.</h1>
+      <p class="lede">
+        A small static site with no build step, no dependencies and no server to keep
+        running. Two files, pushed to <code>main</code>, delivered straight from GitHub's CDN.
+      </p>
+      <div class="actions">
+        <a class="button" href="https://github.com/tmd8me/hello-site">View the repository</a>
+        <a class="button ghost" href="#about">Read more</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section-title">Why keep it small</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Fast by default</h3>
+          <p>Static files are cached at the edge. The whole page is a few kilobytes, so it paints almost instantly on any connection.</p>
+        </article>
+        <article class="card">
+          <h3>Nothing to maintain</h3>
+          <p>No runtime, no package updates, no certificates to renew. GitHub serves the files over HTTPS and keeps it that way.</p>
+        </article>
+        <article class="card">
+          <h3>Easy to change</h3>
+          <p>Edit a file, commit, push. Pages rebuilds on every push to the deployed branch, usually within a minute.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <h2 class="section-title">What's inside</h2>
+      <ul class="stack">
+        <li><strong>index.html</strong><span>One page of semantic markup.</span></li>
+        <li><strong>style.css</strong><span>A single stylesheet, no framework.</span></li>
+        <li><strong>README.md</strong><span>What this is and how it is deployed.</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for the web. Hosted on GitHub Pages.</p>
+    <p class="muted">&copy; <span id="year">2026</span> tmd8me</p>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
